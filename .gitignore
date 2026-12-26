@@ -5,7 +5,7 @@ __pycache__/
 .DS_Store
 .venv/
 .env
-datasets/
+/datasets/
 sam3_checkpoint/
 *.pt
 *.pth
