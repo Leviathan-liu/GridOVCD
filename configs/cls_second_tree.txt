@@ -1,0 +1,2 @@
+background
+tree,trees,forest,woodland,canopy,grove

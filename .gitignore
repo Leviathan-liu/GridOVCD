@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.idea/
+.vscode/
+.DS_Store
+.venv/
+.env
+datasets/
+sam3_checkpoint/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+runs/
+output/
+*.log
