@@ -1,7 +1,7 @@
 <h1 align="center">GridOVCD</h1>
 
-<p align="center"><strong>Open-Vocabulary Change Detection via Grid-Based Feature Aggregation and Semantic Occupancy Reasoning</strong></p>
-<p align="center">Feiyang Liu · Nanqing Liu · Wanghao Sun · Yu Sun · Zhanxuan Hu</p>
+<p align="center"><strong>Open-Vocabulary Change Detection via Grid Feature Aggregation and Occupancy Reasoning</strong></p>
+<p align="center">Feiyang Liu · Yu Sun · Wanghao Sun · Yanghui Song · Nanqing Liu</p>
 <p align="center"><a href="#installation">Installation</a> · <a href="#datasets">Datasets</a> · <a href="#evaluation">Evaluation</a> · <a href="#results">Results</a></p>
 
 Given two aligned remote sensing images and a text query, GridOVCD locates where the target appeared or disappeared. A single frozen SAM 3 provides the visual features and text-guided masks for both dates. No task-specific training is required.
